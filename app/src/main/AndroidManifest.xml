@@ -12,6 +12,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Curd_phongtro">
         <activity
+            android:name=".NewRoomActivity"
+            android:exported="false" />
+        <activity
             android:name=".MainActivity"
             android:exported="true">
             <intent-filter>
